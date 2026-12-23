@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official FAQ · English (英文官网常见问题)
+    url: https://inling.app/faq/
+    about: Answers on setup, BYOK, global AI shutoff, and 7-group encrypted sync.
+  - name: Official FAQ · 简体中文 (中文官网常见问题)
+    url: https://www.inlingai.com/faq/
+    about: 三端安装、扩展、BYOK、关闭 AI 与 7 组加密同步说明。
+  - name: Discord Community (Global)
+    url: https://discord.gg/9d4DHqTQG
+    about: Share beta feedback or get installation help.
+  - name: QQ 交流群 334511247 (简体中文)
+    url: https://qm.qq.com/q/Ez6CUV8VOM
+    about: 进群交流、反馈 Bug 或求助三端安装。
+  - name: Support Email (客服与反馈邮箱)
+    url: mailto:customer-support@inling.net
+    about: Send device model, OS version, beta channel, and exact errors (never include passwords, API keys, or sync PINs).

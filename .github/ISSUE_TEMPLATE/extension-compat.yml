@@ -1,0 +1,64 @@
+name: Extension / Userscript Compatibility Report (扩展 / 脚本兼容反馈)
+description: Report compatibility results or issues for a browser extension or userscript on Inling Browser (反馈 Inling 浏览器三端扩展或用户脚本的兼容情况与复现步骤).
+title: "[Compat] <Extension or Script Name> on <Platform>"
+labels: ["extension-compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please share your test results (working, partial, or broken) for an extension or `.user.js` script on Inling Browser so we can update the compatibility notes. **Do NOT include passwords, API keys, or your 6-digit sync PIN.**
+
+        请填写在 Inling 浏览器上实测扩展或 `.user.js` 用户脚本的情况（可用 / 部分受限 / 无法使用），方便我们持续补充兼容清单。**请勿附带个人密码、API 密钥或 6 位同步 PIN。**
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform & Runtime (平台与运行时)
+      options:
+        - Android · Chromium APK
+        - Android · GeckoView APK
+        - HarmonyOS · ArkWeb
+        - iOS / iPadOS 18.4+ · WebKit
+    validations:
+      required: true
+  - type: input
+    id: device_os
+    attributes:
+      label: Device Model & OS Version (设备型号与系统版本)
+      placeholder: "e.g. Pixel 9 / Android 15, Mate 60 / HarmonyOS, iPhone 16 / iOS 18.4"
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: Inling Browser Version (Inling 浏览器版本)
+      placeholder: "Version shown in Settings → About (设置 → 关于中显示的版本号)"
+    validations:
+      required: true
+  - type: input
+    id: extension_info
+    attributes:
+      label: Extension / Userscript Name & Link (扩展或脚本名称与来源链接)
+      placeholder: "e.g. Dark Reader (Chrome Web Store / Firefox AMO / Greasy Fork link)"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Observed Status (实测状态)
+      options:
+        - Works cleanly (正常可用)
+        - Partial / UI or background issues (部分可用 / 弹窗裁切或切后台失效)
+        - Fails to install or run (无法安装或运行失效)
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps & Site Context (复现步骤与测试站点)
+      description: Mention the test site, mobile vs. desktop site mode, and whether it broke immediately or after backgrounding the app for a minute.
+      placeholder: |
+        1. Installed from ...
+        2. Opened https://...
+        3. Switched to another app for 1 minute -> ...
+    validations:
+      required: true
